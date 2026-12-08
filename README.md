@@ -20,7 +20,7 @@ No.| Full Name| Student ID| Role
 2| Abdurehman Endris| 0735/17| Member
 3| Yeweynshet Kindu| 0679/17| Member
 4| Nejat Hussen| 0512/17| Member     nejah01
-5| Kidist Yimam| 1545/17| Member
+5| Kidist Yimam| 1545/17| Member     kidistyimam
 6| Bilal Alemu| 0513/17| Member
 
 4. Technologies and Tools
